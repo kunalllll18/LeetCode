@@ -13,6 +13,7 @@ My LeetCode solutions and DSA practice in Java.
 | [0119-pascals-triangle-ii](https://github.com/kunalllll18/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0198-house-robber](https://github.com/kunalllll18/LeetCode/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/kunalllll18/LeetCode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/kunalllll18/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/kunalllll18/LeetCode/tree/master/0268-missing-number) |
 | [0463-island-perimeter](https://github.com/kunalllll18/LeetCode/tree/master/0463-island-perimeter) |
 | [0704-binary-search](https://github.com/kunalllll18/LeetCode/tree/master/0704-binary-search) |
@@ -24,6 +25,7 @@ My LeetCode solutions and DSA practice in Java.
 | [0202-happy-number](https://github.com/kunalllll18/LeetCode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/kunalllll18/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/kunalllll18/LeetCode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/kunalllll18/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/kunalllll18/LeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/kunalllll18/LeetCode/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/kunalllll18/LeetCode/tree/master/0290-word-pattern) |
@@ -145,4 +147,8 @@ My LeetCode solutions and DSA practice in Java.
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/kunalllll18/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/kunalllll18/LeetCode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
