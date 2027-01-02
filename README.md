@@ -33,6 +33,7 @@ My LeetCode solutions and DSA practice in Java.
 | [0290-word-pattern](https://github.com/kunalllll18/LeetCode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/kunalllll18/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/kunalllll18/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kunalllll18/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -53,6 +54,7 @@ My LeetCode solutions and DSA practice in Java.
 | [0392-is-subsequence](https://github.com/kunalllll18/LeetCode/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/kunalllll18/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0844-backspace-string-compare](https://github.com/kunalllll18/LeetCode/tree/master/0844-backspace-string-compare) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kunalllll18/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
